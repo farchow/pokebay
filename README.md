@@ -203,14 +203,12 @@ eBay limits how many searches you can run each day. A 5-minute watch uses about 
 | File | Purpose |
 |---|---|
 | `main.py` | The bot |
+| `requirements.txt` | Python packages |
 | `test_ebay_connection.py` | Checks your eBay keys |
-| `test_simple_search.py` | Tests searches using the bot's own code |
 | `discover_working_aspects.py` | Lists current aspect names and values |
-| `discover_aspects.py` | Older discovery script that makes many more requests |
-| `test_aspect_filters.py` | Tries a fixed list of aspect filters |
-| `verified_pokemon_aspects.py`, `working_pokemon_aspects.py` | Hand-written value lists. The bot doesn't use them |
-| `ebay_tasks.db` | Saved watches, created automatically |
-| `setup_guide.md`, `filter_reference.md` | Older guides. If they disagree with this README, follow this one |
+| `.gitignore` | Keeps your keys and local data out of Git |
+
+The bot creates `ebay_tasks.db` when it first runs, to store your watches.
 
 ## Known issues
 
@@ -237,11 +235,4 @@ It has no price-drop alerts, market price comparison or @mentions, and it never 
 
 ## Keep your keys private
 
-Never share or commit `.env`, and reset any key that leaks. If you use Git, add this to `.gitignore`:
-
-```gitignore
-.env
-*.db
-__pycache__/
-discovered_*.json
-```
+Never share or commit `.env`, and reset any key that leaks. The included `.gitignore` keeps `.env` and the bot's database out of Git, but it doesn't protect files you upload by hand through GitHub's website.
