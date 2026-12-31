@@ -1,0 +1,37 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+ 
+# Bot data, created when it runs
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+discovered_*.json
+pull_*.json
+*.log
+ 
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+ 
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+ 
+# Kept locally, not part of the published bot
+/discover_aspects.py
+/verified_pokemon_aspects.py
+/working_pokemon_aspects.py
+/test_aspect_filters.py
+/test_simple_search.py
+/setup_guide.md
+/filter_reference.md
+/courtyard_pulls.py
+/decode_pull.py
+ 
